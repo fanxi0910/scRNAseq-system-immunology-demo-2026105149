@@ -1,0 +1,6 @@
+data/raw/
+results/objects/
+*.rds
+*.gz
+*.fastq
+*.bam
